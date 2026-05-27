@@ -1,0 +1,43 @@
+# 编译输出
+build/
+bin/
+lib/
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.a
+*.lib
+
+# CMake 缓存
+CMakeCache.txt
+CMakeFiles/
+CMakeFiles.txt
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# IDE 文件
+.vscode/
+*.vcxproj
+*.sln
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 环境变量文件
+*.env
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.temp
